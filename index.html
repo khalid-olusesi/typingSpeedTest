@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link rel="stylesheet" href="/typing-speed-test-main/style/index.css" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon.png"
+    />
+
+    <title>Frontend Mentor | Typing Speed Test</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="start-panel active js-start-panel">
+        <button class="start-typing js-start-typing">Start Typing Test</button>
+        <p>Or click the test and start typing</p>
+      </div>
+
+      <div class="header">
+        <div class="left-header">
+          <div class="header-image">
+            <img
+              class="logo"
+              src="/typing-speed-test-main/assets/images/logo-large.svg"
+              alt="No image found"
+            />
+          </div>
+        </div>
+
+        <div class="right-header">
+          <img
+            class="personal-image"
+            src="/typing-speed-test-main/assets/images/icon-personal-best.svg"
+            alt="No image found"
+          />
+
+          <span class="personal-best">
+            Personal best: <span class="js-high-score">0</span> WPM</span
+          >
+        </div>
+      </div>
+      <div class="sub-header js-sub-header">
+        <div class="left-sub-header">
+          <p class="wpm js-wpm">
+            <span class="wpm-span">WPM:</span> <span class="timer">0</span>
+          </p>
+          <p class="accuracy js-accuracy">
+            Accuracy: <span class="accuracy-span">0%</span>
+          </p>
+          <p class="time">
+            Time: <span class="time-span js-time-span">0:46</span>
+          </p>
+        </div>
+
+        <div class="right-sub-header">
+          <div class="difficulty js-difficulty">
+            <p class="difficult-paragraph js-difficult-paragraph">
+              <span class="difficulty-span">Difficulty:</span>
+              <button class="easy" data-level="easy">Easy</button>
+              <button class="medium" data-level="medium">Medium</button>
+              <button class="hard" data-level="hard">Hard</button>
+            </p>
+          </div>
+
+          <div class="mode">
+            <p class="mode-paragraph">
+              <span class="mode-span">Mode: </span>
+              <button class="timed js-timed">Timed (60s)</button>
+              <button class="passage js-passage">Passage</button>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="typing-section js-typing-section">
+        <p class="typing"></p>
+      </div>
+
+      <section class="results-screen js-results-screen">
+        <div class="js-baseline">
+          <div class="icon-part">
+            <div class="circle">
+              <img
+                src="/typing-speed-test-main/assets/images/icon-completed.svg"
+                class="big"
+              />
+              <img
+                src="/typing-speed-test-main/assets/images/icon-completed.svg"
+                class="medium-img"
+                alt="No image found"
+              />
+              <img
+                src="/typing-speed-test-main/assets/images/icon-completed.svg"
+                class="small"
+              />
+            </div>
+            <h1 class="baseline">Baseline Established</h1>
+            <p class="challenge">
+              You have set the bar. Now the real challenge begins-time to beat
+              it.
+            </p>
+          </div>
+          <div class="result-spans">
+            <span class="wpm-result-span js-wpm-result"
+              >WPM: <span class="WPM-span">0</span></span
+            >
+            <span class="accuracy-result-span js-accuracy-result"
+              >Accuracy: <span class="accuracy-span">0%</span></span
+            >
+            <span class="char-result js-char-result"
+              >Characters: <span class="typed-count">0</span>/<span
+                class="error-count"
+                >0</span
+              ></span
+            >
+          </div>
+          <div class="start-again-div">
+            <button class="start-again js-beat-score">
+              Beat this score
+              <img
+                class="restart-icon"
+                src="/typing-speed-test-main/assets/images/icon-restart.svg"
+                alt="No image found"
+              />
+            </button>
+          </div>
+        </div>
+
+        <div class="js-personal-best">
+          <div class="icon-part">
+            <img
+              class="high-score-image"
+              src="/typing-speed-test-main/assets/images/icon-new-pb.svg"
+              alt="No image found"
+            />
+            <h1 class="baseline">High Score Smashed!</h1>
+            <p class="challenge">
+              You're getting faster. That was incredible typing.
+            </p>
+          </div>
+          <div class="result-spans">
+            <span class="wpm-result-span js-wpm-result"
+              >WPM: <span class="WPM-span">0</span>
+            </span>
+            <span class="accuracy-result-span js-accuracy-result"
+              >Accuracy: <span class="accuracy-span">0%</span></span
+            >
+            <span class="char-result js-char-result"
+              >Characters: <span class="typed-count">0</span>/<span
+                class="error-count"
+                >0</span
+              ></span
+            >
+          </div>
+          <div class="start-again-div">
+            <button class="start-again js-beat-score">
+              Beat this score
+              <img
+                class="restart-icon"
+                src="/typing-speed-test-main/assets/images/icon-restart.svg"
+                alt="No image found"
+              />
+            </button>
+          </div>
+
+          <div class="confetti">
+            <img
+              class="confetti-image"
+              src="/typing-speed-test-main/assets/images/pattern-confetti.svg"
+              alt="No images found"
+            />
+          </div>
+        </div>
+
+        <div class="js-test-complete">
+          <div class="icon-part">
+            <div class="circle">
+              <img
+                src="/typing-speed-test-main/assets/images/icon-completed.svg"
+                class="big"
+              />
+              <img
+                src="/typing-speed-test-main/assets/images/icon-completed.svg"
+                class="medium-img"
+                alt="No image found"
+              />
+              <img
+                src="/typing-speed-test-main/assets/images/icon-completed.svg"
+                class="small"
+              />
+            </div>
+            <h1 class="baseline">Test complete!</h1>
+            <p class="challenge">Solid run. Keep pushing to beat high score.</p>
+          </div>
+          <div class="result-spans">
+            <span class="wpm-result-span js-wpm-result"
+              >WPM: <span class="WPM-span">0</span></span
+            >
+            <span class="accuracy-result-span js-accuracy-result"
+              >Accuracy: <span class="accuracy-span">0%</span></span
+            >
+            <span class="char-result js-char-result"
+              >Characters <span class="typed-count">0</span>/<span
+                class="error-count"
+                >0</span
+              ></span
+            >
+          </div>
+          <div class="start-again-div">
+            <button class="start-again js-beat-score">
+              Go Again
+              <img
+                class="restart-icon"
+                src="/typing-speed-test-main/assets/images/icon-restart.svg"
+                alt="No image found"
+              />
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <div class="reset js-reset">
+        <button class="reset-button">
+          Restart Test
+          <img
+            class="restart-icon"
+            src="/typing-speed-test-main/assets/images/icon-restart.svg"
+            alt="No image found"
+          />
+        </button>
+      </div>
+    </div>
+
+    <script
+      type="module"
+      src="/typing-speed-test-main/scripts/index.js"
+    ></script>
+  </body>
+</html>
