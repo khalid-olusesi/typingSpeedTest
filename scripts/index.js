@@ -293,6 +293,13 @@ export function highWpm() {
 
 highWpm();
 
+document.querySelector(".js-reset-high-score").addEventListener("click", () => {
+  localStorage.removeItem("highestWpm");
+  localStorage.removeItem("personalBest");
+  localStorage.removeItem("baselineDone");
+  document.querySelector(".js-high-score").innerText = "0";
+});
+
 const passageDom = document.querySelector(".js-passage");
 const timedDom = document.querySelector(".js-timed");
 

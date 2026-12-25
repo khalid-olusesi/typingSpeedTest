@@ -102,6 +102,24 @@ body {
   font-size: 13px;
 }
 
+.reset-high-score-button {
+  padding: 4px 6px;
+  border: none;
+  border-radius: 6px;
+  background-color: transparent;
+  color: hsl(240, 1%, 59%);
+  font-size: 11px;
+  cursor: pointer;
+  transition:
+    color 0.15s ease,
+    background-color 0.15s ease;
+}
+
+.reset-high-score-button:hover {
+  background-color: hsl(0, 0%, 15%);
+  color: white;
+}
+
 .easy,
 .medium,
 .passage {
@@ -188,10 +206,14 @@ body {
   color: white;
 }
 
+.reset-button .restart-icon {
+  filter: brightness(0) invert(1);
+}
+
 .restart-icon {
   width: 12px;
   height: 12px;
-  color: black;
+  color: white;
 }
 
 .red {
@@ -404,8 +426,4 @@ button:active {
     padding-right: 50%;
   }
 
-  .wpm-result-span,
-  .accuracy-result-span,
-  .char-result {
-  }
 }
